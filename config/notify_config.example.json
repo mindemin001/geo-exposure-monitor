@@ -1,0 +1,9 @@
+{
+  "_README": "Copy to notify_config.json and paste your webhook(s). Leave a field empty to skip that channel. NEVER commit the real notify_config.json — it is git-ignored.",
+  "_feishu": "Feishu/Lark group -> bot -> Custom Bot -> copy webhook URL",
+  "feishu_webhook": "",
+  "_wecom": "WeCom (企业微信) group -> group bot -> copy webhook URL",
+  "wecom_webhook": "",
+  "_serverchan": "For personal WeChat push: get a SendKey at sct.ftqq.com",
+  "serverchan_key": ""
+}

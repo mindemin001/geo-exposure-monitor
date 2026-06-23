@@ -1,0 +1,9 @@
+[
+  {"platform": "qwen-web",    "layer": "L2", "env": "DASHSCOPE_API_KEY", "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions", "model": "qwen-max", "search": true},
+  {"platform": "doubao-web",  "layer": "L2", "env": "ARK_API_KEY",       "url": "https://ark.cn-beijing.volces.com/api/v3/responses", "model": "ep-YOUR-DOUBAO-ENDPOINT-ID",   "responses_api": true, "search": true},
+  {"platform": "deepseek-web","layer": "L2", "env": "ARK_API_KEY",       "url": "https://ark.cn-beijing.volces.com/api/v3/responses", "model": "ep-YOUR-DEEPSEEK-ENDPOINT-ID", "responses_api": true, "search": true},
+
+  {"platform": "qwen-base",    "layer": "L3", "env": "DASHSCOPE_API_KEY", "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions", "model": "qwen-max", "search": false},
+  {"platform": "doubao-base",  "layer": "L3", "env": "ARK_API_KEY",       "url": "https://ark.cn-beijing.volces.com/api/v3/responses", "model": "ep-YOUR-DOUBAO-ENDPOINT-ID",   "responses_api": true, "search": false},
+  {"platform": "deepseek-base","layer": "L3", "env": "ARK_API_KEY",       "url": "https://ark.cn-beijing.volces.com/api/v3/responses", "model": "ep-YOUR-DEEPSEEK-ENDPOINT-ID", "responses_api": true, "search": false}
+]

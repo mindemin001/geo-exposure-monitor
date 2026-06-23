@@ -1,0 +1,15 @@
+# --- secrets & private config: NEVER commit ---
+config/notify_config.json
+config/targets.json
+config/platforms.json
+
+# --- monitoring output ---
+output/
+*.csv
+!config/*.example.json
+
+# --- python ---
+__pycache__/
+*.pyc
+.venv/
+venv/

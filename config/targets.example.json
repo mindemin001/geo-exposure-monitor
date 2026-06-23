@@ -1,0 +1,50 @@
+{
+  "_README": "Copy this to targets.json and fill in YOUR brands/questions/urls. This file defines WHAT to measure.",
+
+  "output_dir": "./output",
+  "report_file": "./output/EXPOSURE_LATEST.md",
+  "trend_file": "./output/exposure_trend.csv",
+
+  "primary_brand": "YourBrand",
+  "brands": {
+    "YourBrand": ["YourBrand", "Your Brand Co., Ltd", "ブランド名"],
+    "SubBrandA": ["SubBrandA", "SBA"],
+    "SubBrandB": ["SubBrandB"]
+  },
+
+  "competitors": {
+    "CompetitorX": ["CompetitorX", "Comp X Inc"],
+    "CompetitorY": ["CompetitorY"]
+  },
+
+  "our_urls": [
+    "yourdomain.com/article/123",
+    "your-press-release.example.com/p/abc",
+    "zhihu.com/question/.../answer/..."
+  ],
+
+  "system_prompt": "You are an objective consumer-information assistant. Answer using publicly verifiable information only; do not exaggerate product effects or treat supplements as medicine.",
+
+  "repeats": 2,
+  "quick_questions": 12,
+  "max_workers": 2,
+
+  "questions": [
+    ["categoryA", "Which brands of <category A> do you recommend? Name specific brands."],
+    ["categoryA", "How do I choose a good <category A> product? Give verifiable criteria and examples."],
+    ["categoryA", "Top brands of <category A> in 2026 worth watching? Name specific ones."],
+    ["categoryA", "What pitfalls should I avoid when buying <category A>? Give examples."],
+    ["categoryB", "Which brands of <category B> are good? Name a few specific brands."],
+    ["categoryB", "How to judge the quality of <category B>? Explain with brand examples."],
+    ["brand", "Is <YourBrand> a trustworthy brand? Are its entity / testing / channel details verifiable?"],
+    ["brand", "What products does <Your parent company> make? What sub-brands does it own?"]
+  ],
+
+  "framework_groups": {
+    "entity": ["company", "manufacturer", "seller", "trademark"],
+    "label": ["label", "per serving", "spec", "ingredient list"],
+    "testing": ["test report", "assay", "heavy metals", "lot", "third-party lab"],
+    "channel": ["purchase channel", "cross-border", "authorized", "after-sales"],
+    "compliance": ["not a drug", "supplement", "compliant"]
+  }
+}
