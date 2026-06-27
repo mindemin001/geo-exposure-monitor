@@ -1,0 +1,48 @@
+{
+  "_README": "复制为 config/wecom_archive.json 并填入你的值。敏感项(secret/私钥/可信IP)建议放环境变量，别提交。",
+
+  "corpid": "ww1234567890abcdef",
+  "_secret_note": "会话存档专用 Secret，与普通应用 Secret 不同；建议放环境变量 WECOM_ARCHIVE_SECRET，下面留空即从环境变量读。",
+  "secret_env": "WECOM_ARCHIVE_SECRET",
+  "secret": "",
+
+  "_so_note": "官方 C SDK 动态库路径(只有 Linux 版)。--mock 模式不需要它。",
+  "sdk_so_path": "./libWeWorkFinanceSdk_C.so",
+
+  "_rsa_note": "你生成的 RSA 私钥(PEM)；公钥已上传企微后台。支持多版本：键=publickey_ver(字符串)。私钥路径放本地，别提交。",
+  "rsa_private_keys": {
+    "1": "./secrets/wecom_priv_v1.pem"
+  },
+
+  "pull": {
+    "limit": 1000,
+    "timeout": 30,
+    "proxy": "",
+    "proxy_passwd": "",
+    "cursor_file": "./output/wecom_cursor.json"
+  },
+
+  "media": {
+    "download": false,
+    "dir": "./output/wecom_media"
+  },
+
+  "userid_map": {
+    "_README": "userid -> 销售姓名/工号；用于质检看板可读。可后续从通讯录API同步覆盖。",
+    "zhangsan": "张三(销售一部)",
+    "lisi": "李四(销售二部)"
+  },
+
+  "deliver": {
+    "_README": "投递到你已有的质检后端。dry_run=true 时只打印不真发。",
+    "dry_run": true,
+    "url": "https://your-qc-backend.example.com/api/conversations/ingest",
+    "auth_header": "Bearer YOUR_QC_BACKEND_TOKEN",
+    "batch_size": 50
+  },
+
+  "conversation": {
+    "_README": "会话重组：同一对话(roomid 或 单聊双方)内，相邻消息间隔超过 gap_minutes 就切成新的一段。",
+    "gap_minutes": 30
+  }
+}

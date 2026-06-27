@@ -1,0 +1,29 @@
+{
+  "_README": "两台机器共享的状态白板。干完一段就更新自己那一栏并 push；对方 pull 后即知进度。时间字符串手填。",
+  "updated_by": "A机(云端Claude)",
+  "updated_at": "2026-06-27",
+  "task": "企业微信会话内容存档 -> AI质检后端 对接",
+
+  "a_machine": {
+    "role": "云端Claude：搭对接脚手架(拉取/解密/归一化/投递)",
+    "status": "in-progress",
+    "note": "已建同步协议(sync/)+配置样例(config/wecom_archive.example.json)。脚手架脚本 scripts/wecom_archive.py 尚未提交，下一步写。等 B 机提供真实环境信息。",
+    "needs": [
+      "B机确认: 是否已认证企业 + 能否买会话存档席位",
+      "B机提供(放本地, 别进仓库): archive_secret、RSA私钥、libWeWorkFinanceSdk_C.so",
+      "老板拍板: 跑取数的 Linux 机器(云主机即可) 的出口IP, 加企微可信IP白名单"
+    ]
+  },
+
+  "b_machine": {
+    "role": "本地Claude/有真环境的一方",
+    "status": "pending",
+    "note": "",
+    "needs": []
+  },
+
+  "blockers": [
+    "会话存档 license 未确认(按席位付费, 唯一硬成本)",
+    "取数机器需为 Linux(官方SDK只有Linux .so)"
+  ]
+}
